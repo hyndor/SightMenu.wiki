@@ -51,4 +51,5 @@ private void initSingleTemplateWithItems() {
                 .createMenuTemplateImpl();
 }
 ```
+MenuItem constructor consists of two parameters: MenuIcon and index. Index system starts with 0.
 Now you have a basic understanding of how SightMenu works
