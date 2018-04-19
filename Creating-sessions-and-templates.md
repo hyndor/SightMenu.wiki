@@ -19,6 +19,7 @@ For now our template doesn't have any items. Template consists of many MenuItem 
 SightMenu provides you with two default implementations of MenuItem, cached and per player. What is the difference? If the icon is static and is the same for all players you should select cached, if it is dynamic for example you want to show player's name in lore, then you select per player MenuItem. Let's add some items to our template.
 
 ```java
+private void initSingleTemplateWithItems() {
        apiInstance
                 .templateBuilder()
                 .singleTemplate()
@@ -48,5 +49,6 @@ SightMenu provides you with two default implementations of MenuItem, cached and 
                                 .build()
                 )
                 .createMenuTemplateImpl();
+}
 ```
 Now you have a basic understanding of how SightMenu works
