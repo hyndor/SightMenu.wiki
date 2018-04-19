@@ -55,7 +55,7 @@ MenuItem constructor consists of two parameters: MenuIcon and index. Index syste
 
 # Creating session
 Ok. When we have our template for our session we want to show that template for players, we have to create menu session. You should get MenuFactory object and invoke createSingleSession with parameters: template and player. Let's see an example.
-```
+```java
 apiInstance.getMenuFactory().createSingleSession(player, template);
 ```
 And that's all you need to create session. When you invoke create session it is automatically shows menu to the player.
