@@ -18,7 +18,7 @@ What have we done? From our apiInstance we got templateBuilder, asked for single
 For now our template doesn't have any items. Template consists of many MenuItem objects.
 SightMenu provides you with two default implementations of MenuItem, cached and per player. What is the difference? If the icon is static and is the same for all players you should select cached, if it is dynamic for example you want to show player's name in lore, then you select per player MenuItem. Let's add some items to our template.
 
-```
+```java
        apiInstance
                 .templateBuilder()
                 .singleTemplate()
