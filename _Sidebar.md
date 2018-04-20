@@ -6,3 +6,5 @@
   - [Making simple template](https://github.com/hyndor/SightMenu/wiki/Creating-sessions-and-templates#creating-simple-template-with-builder)
   - [Menu Items](https://github.com/hyndor/SightMenu/wiki/Creating-sessions-and-templates#items)
   - [Creating session](https://github.com/hyndor/SightMenu/wiki/Creating-sessions-and-templates#creating-session)
+  - [Paginated template](https://github.com/hyndor/SightMenu/wiki/Pagination#paginated-template)
+  - [Paginated session](https://github.com/hyndor/SightMenu/wiki/Pagination#paginated-session)
