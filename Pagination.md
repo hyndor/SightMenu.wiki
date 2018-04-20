@@ -26,7 +26,7 @@ All we need to create a paginated session is just to make a one method call.
 ```java
 apiInstance.getMenuFactory().createPaginatedSession(event.getPlayer(), paginatedMenuTemplate);
 ```
-And... that's all. Menu will be opened. But wait, how can we create for example item that will change pages? Menu session can act as a proxy. We can send header(payload) to menu session and also can subsribe for that headers. PaginatedSession subscribes for payloads and can change pages when receives headers. 
+And... that's all. Main page will be opened. But wait, how can we create for example item that will change pages? Menu session can act as a proxy. We can send header(payload) to menu session and also can subsribe for that headers. PaginatedSession subscribes for payloads and can change pages when receives headers. 
 ```java
     private MenuTemplate createOneFromPaginatedTemplate() {
         return apiInstance
